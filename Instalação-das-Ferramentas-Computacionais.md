@@ -6,7 +6,7 @@
 * Depois de todos os passos, ainda não foi possível importar o cv2, desse modo foi feito o comando:
 `sudo apt-get install python-opencv`
 
-### Para instalar VSCode:
+# Para instalar VSCode:
 * Entrou-se no site: https://code.visualstudio.com/download
 * Escolheu-se a versão mais adequada ao sistema operacional da máquina (Ubuntu) e realizou-se o download
 * Clicou-se no link baixado e seguiu-se com a instalação normalmente
