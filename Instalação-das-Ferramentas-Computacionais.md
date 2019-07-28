@@ -3,7 +3,7 @@
 * Após realizar o CMake apareceu o erro: "Add the installation prefix of "Qt5Core" to CMAKE_PREFIX_PATH or set
 "Qt5Core_DIR" to a directory containing one of the above files", então usou-se o seguinte comando:
 `sudo apt-get install qt5-default`
-* Depois de todos os passos, ainda não foi possível importar o cv2, então:
+* Depois de todos os passos, ainda não foi possível importar o cv2, desse modo foi feito o comando:
 `sudo apt-get install python-opencv`
 
 ### Para instalar VSCode:
