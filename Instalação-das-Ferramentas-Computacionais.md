@@ -7,6 +7,6 @@
 `sudo apt-get install python-opencv`
 
 ### Para instalar VSCode:
-* Entrar no site: https://code.visualstudio.com/download
-* Escolher a versão mais adequada ao sistema operacional da máquina e realizar o download
-* Clicar no link baixado e seguir com a instalação normalmente
+* Entrou-se no site: https://code.visualstudio.com/download
+* Escolheu-se a versão mais adequada ao sistema operacional da máquina (Ubuntu) e realizou-se o download
+* Clicou-se no link baixado e seguiu-se com a instalação normalmente
