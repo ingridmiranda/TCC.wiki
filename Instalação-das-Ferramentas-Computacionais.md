@@ -10,3 +10,9 @@
 * Entrou-se no site: https://code.visualstudio.com/download
 * Escolheu-se a versão mais adequada ao sistema operacional da máquina (Ubuntu) e realizou-se o download
 * Clicou-se no link baixado e seguiu-se com a instalação normalmente
+
+### Bibliotecas adicionais
+* Para adicionar comunicação serial com arduíno
+```
+sudo apt-get install -f python-serial
+```
