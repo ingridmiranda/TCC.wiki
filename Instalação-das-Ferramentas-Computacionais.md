@@ -16,3 +16,10 @@
 ```
 sudo apt-get install -f python-serial
 ```
+
+* Para adicionar biblioteca Tkinter:
+```
+pip install Pillow
+pip install image
+sudo apt-get install python-imaging-tk
+```
